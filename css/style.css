@@ -1,0 +1,28 @@
+.nav {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: rgb(0, 4, 54);
+}
+.nav h2 {
+  flex: 1;
+  text-align: center;
+  margin: 0;
+  color: white;
+}
+.botonwasap {
+  background-color: #25D366; 
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: rgb(0, 28, 39);
+}
+.nav img {
+  height: 50px; 
+  border-radius: 100px;
+}
